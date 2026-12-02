@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <CourseTargetFramework Condition="'$(CourseTargetFramework)' == ''">net8.0</CourseTargetFramework>
+    <TargetFramework>$(CourseTargetFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>
